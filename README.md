@@ -1,24 +1,28 @@
 ### Hi, I'm Jithumon 👋
 
-Backend engineer intern at **FundsIndia** (mutual fund investment platform), graduating **BCA (Hons) in 2027** with a **9.5 CGPA**. Open to full-time Software Engineer / Backend roles from **May 2027**: Chennai, Bangalore or remote.
+Backend engineer intern at **FundsIndia** (mutual fund and stock investing platform), finishing a **BCA (Hons) in 2027** with a **9.5 CGPA**. I like problems where being *correct* matters more than looking correct: money movement, regulated flows, and AI agents that have to be measured before they ship.
 
-**What I work on at FundsIndia**
-- SIP lifecycle and edit-flow system covering 15+ SIP types (Java, Spring Boot, REST, JWT, Redis)
-- MF Central contact change and folio consolidation: OTP verification, encrypted and signed submissions, retries, audit logging
-- Email revamp on SendGrid dynamic templates, SMS via Kaleyra
-- Deployments on AWS EKS with Docker, Kubernetes and Bitbucket Pipelines
+Open to full-time **Software Engineer / Backend / AI Engineer** roles from **June 2027**: Chennai, Bengaluru, remote, or the UAE.
 
-**Selected projects**
-| Project | What it is | Stack |
+**Flagship projects**
+
+| Project | What it proves | Stack |
 |---|---|---|
-| [CreatorsJoy RAG](https://github.com/jithu2023/creatorjoy-rag-challenge) · [live](https://creatorjoy-rag-challenge.vercel.app) | Compare YouTube/Instagram videos and chat with them; streaming, source-cited answers. Built solo in ~20 hours for a YC-backed startup's screening, cleared in the top 1% | FastAPI, Next.js 15, ChromaDB, Groq Llama 3.3 70B |
-| [PolicyCentral](https://github.com/jithu2023/PolicyCentral) | RAG health-insurance recommender that matches policies to a user's health profile and finances | FastAPI, LangChain, ChromaDB, React |
-| [Market ETF Prediction](https://github.com/jithu2023/mutual-fund-price-prediction) | End-to-end ML on 5 years of SPY data with time-aware validation (Linear Regression R² = 0.975) | Python, pandas, scikit-learn |
-| [AI Spend Audit](https://github.com/jithu2023/ai-spend-audit) · [live](https://ai-spend-audit-hazel-seven.vercel.app) | Audits a company's AI tool spend and shows savings in 60 seconds, with PDF reports and shareable links; 19 Vitest tests | Next.js 15, Supabase, Resend |
-| [Resumind](https://github.com/jithu2023/ai-resume-analyzer) · [live](https://quiet-selkie-e20ae4.netlify.app) | AI resume analyzer: ATS score against a job description with tailored feedback, fully client-side | React, TypeScript, Zustand, Puter.js |
+| [payments-ledger](https://github.com/jithu2023/payments-ledger) | Double-entry ledger with idempotent transfers, deadlock-free row locking, a transactional outbox and self-reconciliation. CI runs 19 tests against real Postgres, then a load test: **20,000 transfers at ~1,200 req/s, 0 errors, every balance reconciled**. Locking order measured: naive approach = 761 deadlocks, ordered locking = 0 | Java 21, Spring Boot 3, PostgreSQL, GitHub Actions |
+| [mcp-langgraph-agent-evals](https://github.com/jithu2023/mcp-langgraph-agent-evals) | MCP tool server + LangGraph agent for investor support, with a golden dataset that **gates every push**: tool-selection accuracy 1.00, retrieval hit@1 0.95, zero account-data leaks. v2 lifted reworded-question accuracy 41% → 64% and correct declines 33% → 83% | Python, LangGraph, MCP, pytest |
+| [h2o-mojo-churn-scoring](https://github.com/jithu2023/h2o-mojo-churn-scoring) | AutoML model taken to production: MOJO served from Spring Boot with a CI parity test proving Java predictions match training scores to 1e-16 | H2O-3, Java 21, Docker, Kubernetes |
+| [CreatorsJoy RAG](https://github.com/jithu2023/creatorjoy-rag-challenge) · [live](https://creatorjoy-rag-challenge.vercel.app) | Built solo in ~20 hours for a YC-backed startup's screening (cleared in the top 1%). Eval set on 10 transcripts took retrieval failures from 40% to 0% | FastAPI, Next.js 15, ChromaDB, Groq |
 
-**Tech:** Java · Spring Boot · Python · FastAPI · Node.js · TypeScript · React · PostgreSQL · MSSQL · MySQL · MongoDB · Redis · AWS (EKS, S3, CloudWatch) · Docker · Kubernetes · LangChain
+**More:** [PolicyCentral](https://github.com/jithu2023/PolicyCentral) (RAG insurance recommender) · [AI Spend Audit](https://github.com/jithu2023/ai-spend-audit) (Next.js + Supabase, 19 Vitest tests) · [Resumind](https://github.com/jithu2023/ai-resume-analyzer) (client-side ATS analyzer)
 
-**DSA:** 5x Kalvium LeetCode Challenge winner · 5x CampusLeet winner · [LeetCode](https://leetcode.com/u/Jithu_924/)
+**At FundsIndia**
+- Owned the investor email/mobile change platform end to end via MF Central: dual-OTP verification, encrypted and signed submissions with retries, masked audit logs, Re-KYC triggers
+- Eligibility engine routing Individual, NRI, Corporate, Minor and Joint investors to CAMS or KFintech
+- Closed 2 IDOR vulnerabilities and removed plaintext OTPs from logs; ~80% faster responses with Redis caching
+- Ship to AWS EKS with Docker, Kubernetes and Bitbucket Pipelines
+
+**Tech:** Java · Spring Boot · Python · FastAPI · Node.js · TypeScript · PostgreSQL · MSSQL · MySQL · MongoDB · Redis · AWS · Docker · Kubernetes · LangGraph · LangChain · MCP · RAG
+
+**DSA:** 5x CampusLeet challenge winner · [LeetCode](https://leetcode.com/u/Jithu_924/)
 
 📫 [LinkedIn](https://www.linkedin.com/in/jithumonjacob) · jithujacob924@gmail.com
